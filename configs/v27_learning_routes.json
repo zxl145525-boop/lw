@@ -1,0 +1,14 @@
+{
+  "lr": 0.0003,
+  "epsilon": 0.95,
+  "epsilon_decay": 0.98,
+  "reward_scale": 0.01,
+  "batch_size": 16,
+  "target_update": 5,
+  "ga_pop_size": 32,
+  "ga_generations": 16,
+  "ga_mutation_rate": 0.2,
+  "ga_elite_size": 2,
+  "aco_alpha": 0.5,
+  "aco_beta": 5.0
+}

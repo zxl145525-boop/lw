@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# IDE and local machine files
+.idea/
+.vscode/
+*.iml
+*.user
+*.suo
+
+# Secrets and local paths
+.env
+*.key
+*.pem
+credentials.json
+
+# Temporary and backup files
+tmp/
+temp/
+cache/
+work/
+backup/
+before_*/
+*.tmp
+*.log
+
+# Checkpoints and large training artifacts
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# Generated outputs: keep only documentation and selected summaries
+outputs/*/*
+!outputs/README.md
+results/raw/
+
+# Private/raw data
+data/raw/
+data/private/
+data/*.csv
+data/*.xlsx
+data/*.zip

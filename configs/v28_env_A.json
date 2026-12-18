@@ -1,0 +1,17 @@
+{
+  "environment_mode": "A",
+  "service_noise": 0.03,
+  "distributor_kappa": [1.0, 0.5, 0.3333333333333333],
+  "private_obs_mode": "shared",
+  "independent_idqn": true,
+  "td_loss": "smooth_l1",
+  "double_q": true,
+  "lr": 0.0001,
+  "epsilon": 0.95,
+  "epsilon_decay": 0.9,
+  "reward_scale": 0.01,
+  "batch_size": 32,
+  "target_update": 25,
+  "dial_sequence_len": 7,
+  "dial_burn_in": 3
+}

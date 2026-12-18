@@ -1,0 +1,26 @@
+{
+  "environment_mode": "D",
+  "private_obs_mode": "v28_private",
+  "independent_idqn": false,
+  "shared_network": true,
+  "td_loss": "smooth_l1",
+  "double_q": true,
+  "counterfactual_loss_weight": 0.02,
+  "message_aux_weight": 0.01,
+  "balanced_distributor_replay": true,
+  "lr": 0.0001,
+  "epsilon": 0.95,
+  "epsilon_decay": 0.97,
+  "reward_scale": 0.01,
+  "batch_size": 32,
+  "target_update": 25,
+  "dial_sequence_len": 7,
+  "dial_burn_in": 3,
+  "ema_decay": 0.99,
+  "market_ii_smooth": true,
+  "market_ii_amplitude": 0.12,
+  "market_ii_noise": 0.10,
+  "service_noise": 0.02,
+  "q_tie_threshold": 0.0
+  ,"entropy_bonus": 0.005
+}

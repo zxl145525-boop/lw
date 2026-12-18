@@ -1,0 +1,8 @@
+{
+  "lr": 0.0003,
+  "epsilon": 0.95,
+  "epsilon_decay": 0.98,
+  "reward_scale": 0.01,
+  "batch_size": 16,
+  "target_update": 5
+}
