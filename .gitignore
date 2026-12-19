@@ -34,6 +34,8 @@ before_*/
 *.pth
 *.ckpt
 checkpoints/
+third_party/bidirectional_reference/results/
+third_party/bidirectional_reference/scratch/
 
 # Generated outputs: keep only documentation and selected summaries
 outputs/*/*
